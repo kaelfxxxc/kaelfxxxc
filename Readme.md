@@ -1,5 +1,5 @@
 # 💫 About Me:
-Full-Stack Engineer | Web DevOps<br><br>🛠 Stack: React.js • Node.js • TypeScript • Express<br>🗄 Data: PostgreSQL (Supabase) • MySQL • MongoDB<br>🚀 Philosophy: Building scalable, type-safe systems with a deployment-first mindset. Turning complex logic into seamless user experiences.
+Full-Stack Engineer | AI Engineer<br><br>🛠 Stack: React.js • Node.js • TypeScript • Express<br>🗄 Data: PostgreSQL (Supabase) • MySQL • MongoDB<br>🚀 Philosophy: Building scalable, type-safe systems with a deployment-first mindset. Turning complex logic into seamless user experiences.
 
 
 ## 🌐 Socials:
